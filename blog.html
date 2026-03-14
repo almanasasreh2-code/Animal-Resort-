@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المدونة - منتجع الحيوانات الأليفة</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="language.js" defer></script>
+    <script src="common.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🐾 منتجع الحيوانات</div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">حول المنتجع</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="booking.html">الحجز</a></li>
+                <li><a href="gallery.html">المعرض</a></li>
+                <li><a href="blog.html" class="active">المدونة</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <div class="controls">
+                <div class="lang-dropdown">
+                    <button id="langBtn" aria-haspopup="true" aria-expanded="false">العربية ▾</button>
+                    <ul class="lang-menu" role="menu">
+                        <li role="menuitem" data-lang="ar">العربية</li>
+                        <li role="menuitem" data-lang="en">English</li>
+                        <li role="menuitem" data-lang="zh">中文</li>
+                    </ul>
+                </div>
+                <button id="themeBtn" onclick="toggleTheme(this)">🌙</button>
+            </div>
+        </nav>
+    </header>
+    
+    <section class="hero" id="home" style="background: var(--gradient-hero);">
+        <div class="hero-content">
+            <h1>مدونة منتجع الحيوانات</h1>
+            <p>نصائح ومعلومات مفيدة لرعاية حيواناتك الأليفة</p>
+        </div>
+    </section>
+    
+    <section id="blog">
+        <div class="container">
+            <h2>أحدث المقالات</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <img src="images/رعاية يومية.jpg" alt="نصائح لرعاية الكلاب">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">15 مارس 2026</span>
+                            <span class="blog-category">كلاب</span>
+                        </div>
+                        <h3>نصائح هامة لرعاية كلبك في الصيف</h3>
+                        <p>مع اقتراب فصل الصيف، من المهم أن تهيئ بيئة مناسبة لكلبك. تعرف على أفضل الطرق للحفاظ على برودة حيوانك وتجنب الإجهاد الحراري.</p>
+
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <img src="images/تغذية القطط.jpg" alt="تغذية القطط">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">12 مارس 2026</span>
+                            <span class="blog-category">قطط</span>
+                        </div>
+                        <h3>أفضل أنواع الطعام لقططك</h3>
+                        <p>التغذية السليمة هي أساس صحة قطتك. اكتشف أهم العناصر الغذائية التي تحتاجها قططها وأنواع الطعام الموصى بها من الأطباء البيطريين.</p>
+
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <img src="images/تدريب الحيوانات.jpg" alt="تدريب الحيوانات">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">10 مارس 2026</span>
+                            <span class="blog-category">تدريب</span>
+                        </div>
+                        <h3>أساسيات تدريب حيوانك الأليف</h3>
+                        <p>التدريب السليم يساعد على بناء علاقة قوية مع حيوانك. تعلم أفضل التقنيات لتدريب حيوانك الأليف بفعالية وحب.</p>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <img src="images/الخدمات البيطرية.jpg" alt="الصحة البيطرية">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">8 مارس 2026</span>
+                            <span class="blog-category">صحة</span>
+                        </div>
+                        <h3>علامات مرض حيوانك الأليف</h3>
+                        <p>من المهم أن تتعرف على العلامات المبكرة للأمراض عند حيواناتك الأليفة. تعرف على الأعراض التي تستدعي زيارة الطبيب البيطري فوراً.</p>
+
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <img src="images/خدمة التوصيل.jpg" alt="السفر مع الحيوانات">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">5 مارس 2026</span>
+                            <span class="blog-category">سفر</span>
+                        </div>
+                        <h3>كيف تسافر بأمان مع حيوانك الأليف</h3>
+
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <img src="images/ألعاب مفيدة لحيوانك الأليف.jpg" alt="اللعب والترفيه">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">3 مارس 2026</span>
+                            <span class="blog-category">لعب</span>
+                        </div>
+                        <h3>ألعاب مفيدة لحيوانك الأليف</h3>
+
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <section id="newsletter">
+        <div class="container">
+            <h2>اشترك في نشرتنا البريدية</h2>
+            <p>احصل على نصائح ومعلومات مفيدة لرعاية حيوانك الأليف</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="بريدك الإلكتروني" required>
+                <button type="submit" class="cta-button">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 منتجع الحيوانات الأليفة. جميع الحقوق محفوظة.</p>
+        <p>تصميم حديث وآمن | خدمات متميزة | رعاية 24/7</p>
+    </footer>
+    
+    <script>
+        // Language switching
+        let currentLang = 'ar';
+        let currentCurr = 'cny';
+        
+        function changeLang(lang) {
+            currentLang = lang;
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            localStorage.setItem('lang', currentLang);
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+        }
+        
+        // toggle dropdown menu
+        document.addEventListener('click', function(e) {
+            const dropdown = document.querySelector('.lang-dropdown');
+            if (!dropdown) return;
+            if (dropdown.contains(e.target)) {
+                dropdown.classList.toggle('open');
+                const btn = dropdown.querySelector('button');
+                const isOpen = dropdown.classList.contains('open');
+                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            } else {
+                dropdown.classList.remove('open');
+                const btn = dropdown.querySelector('button');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            }
+        });
+        
+        // menu item selection
+        document.querySelectorAll('.lang-menu li').forEach(li => {
+            li.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const chosen = this.getAttribute('data-lang');
+                changeLang(chosen);
+                const dropdown = document.querySelector('.lang-dropdown');
+                if (dropdown) dropdown.classList.remove('open');
+                const btn = document.getElementById('langBtn');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            });
+        });
+        
+        function changeCurr(select) {
+            const value = select.value;
+            currentCurr = value;
+            localStorage.setItem('curr', currentCurr);
+            
+            // Update prices
+            const prices = document.querySelectorAll('.price');
+            prices.forEach(priceEl => {
+                const text = priceEl.textContent;
+                const match = text.match(/(\d+)/);
+                if (match) {
+                    const cnyPrice = parseInt(match[1]);
+                    let newPrice;
+                    let symbol;
+                    if (value === 'usd') {
+                        newPrice = Math.round(cnyPrice / 7.21);
+                        symbol = '$';
+                    } else { // cny
+                        newPrice = cnyPrice;
+                        symbol = '¥';
+                    }
+                    priceEl.textContent = text.replace(/\d+/, newPrice).replace(/¥/, symbol);
+                }
+            });
+        }
+        
+        function toggleTheme(btn) {
+            document.body.classList.toggle('dark');
+            if (document.body.classList.contains('dark')) {
+                btn.textContent = '☀️';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                btn.textContent = '🌙';
+                localStorage.setItem('theme', 'light');
+            }
+        }
+        
+        // Load preferences from localStorage
+        window.addEventListener('load', function() {
+            const savedLang = localStorage.getItem('lang') || 'ar';
+            const savedCurr = localStorage.getItem('curr') || 'cny';
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            
+            currentLang = savedLang;
+            currentCurr = savedCurr;
+            
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark');
+                document.getElementById('themeBtn').textContent = '☀️';
+            }
+            
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+            
+            const currSelect = document.getElementById('currSelect');
+            if (currSelect) {
+                currSelect.value = currentCurr;
+                changeCurr(currSelect); // Update prices on load
+            }
+        });
+        
+        function subscribeNewsletter(event) {
+            event.preventDefault();
+            alert('شكراً لاشتراكك في نشرتنا البريدية! ستصلك أحدث المقالات والنصائح قريباً.');
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>

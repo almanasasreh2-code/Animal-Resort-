@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا - منتجع الحيوانات الأليفة</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="language.js" defer></script>
+    <script src="common.js" defer></script>
+    <!-- Google Maps embedded without API key -->
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🐾 منتجع الحيوانات</div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">حول المنتجع</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="booking.html">الحجز</a></li>
+                <li><a href="gallery.html">المعرض</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="contact.html" class="active">تواصل معنا</a></li>
+            </ul>
+            <div class="controls">
+                <div class="lang-dropdown">
+                    <button id="langBtn" aria-haspopup="true" aria-expanded="false">العربية ▾</button>
+                    <ul class="lang-menu" role="menu">
+                        <li role="menuitem" data-lang="ar">العربية</li>
+                        <li role="menuitem" data-lang="en">English</li>
+                        <li role="menuitem" data-lang="zh">中文</li>
+                    </ul>
+                </div>
+                <button id="themeBtn" onclick="toggleTheme(this)">🌙</button>
+            </div>
+        </nav>
+    </header>
+    
+    <section class="hero" id="home" style="background: var(--gradient-hero);">
+        <div class="hero-content">
+            <h1>تواصل معنا</h1>
+            <p>نحن هنا للإجابة على جميع استفساراتك وتلبية احتياجات حيوانك الأليف</p>
+        </div>
+    </section>
+    
+    <section id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div><h3>معلومات التواصل</h3></div>
+                    <div class="contact-item">
+                        <div><h4>📞 الهاتف</h4><p>+966 XX XXX XXXX</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <div><h4>📧 البريد الإلكتروني</h4><p>info@petresort.com</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <div><h4>📍 العنوان</h4><p>شارع الحيوانات الأليفة، المدينة<br>الرمز البريدي: 12345</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <div><h4>⏰ ساعات العمل</h4><p>السبت - الخميس: 8:00 - 20:00</p><p>الجمعة: 10:00 - 18:00</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <div><h4>🚨 الطوارئ</h4><p>خدمة الطوارئ 24/7<br>+966 55 XXX XXXX</p></div>
+                    </div>
+                </div>
+                <form id="contactForm" aria-label="نموذج التواصل">
+                    <div class="form-group"><label for="name">اسمك الكامل *</label><input type="text" id="name" name="name" required aria-required="true"></div>
+                    <div class="form-group"><label for="email">البريد الإلكتروني *</label><input type="email" id="email" name="email" required aria-required="true"></div>
+                    <div class="form-group"><label for="phone">رقم الهاتف *</label><input type="tel" id="phone" name="phone" required aria-required="true"></div>
+                    <div class="form-group"><label for="subject">الموضوع *</label><select id="subject" name="subject" required aria-required="true"><option value="">اختر الموضوع</option><option value="booking">استفسار عن الحجز</option><option value="services">معلومات عن الخدمات</option><option value="pricing">أسعار وعروض</option><option value="complaint">شكوى أو اقتراح</option><option value="emergency">حالة طارئة</option><option value="other">أخرى</option></select></div>
+                    <div class="form-group"><label for="pet-type">نوع الحيوان الأليف</label><select id="pet-type" name="pet-type"><option value="">اختر النوع</option><option value="dog">كلب</option><option value="cat">قطة</option><option value="rabbit">أرنب</option><option value="bird">طائر</option><option value="other">أخرى</option></select></div>
+                    <div class="form-group"><label for="message">رسالتك *</label><textarea id="message" name="message" required aria-required="true" placeholder="أخبرنا عن احتياجاتك وأسئلتك..."></textarea></div>
+                    <div class="form-group"><label for="urgency">درجة الاستعجال</label><select id="urgency" name="urgency"><option value="normal">عادية</option><option value="urgent">عاجلة</option><option value="emergency">طارئة جداً</option></select></div>
+                    <button type="submit" class="submit-button">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <section id="map">
+        <div class="container">
+            <h2>موقعنا</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3626.8!2d46.6753!3d24.7136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDQyJzQ5LjAiTiA0NsKwNDAnMzEuMSJF!5e0!3m2!1sen!2s!4v1630000000000!5m2!1sen!2s" width="100%" height="400" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy"></iframe>
+                <div class="map-info">
+                    <h3>منتجع الحيوانات الأليفة</h3>
+                    <p>شارع الحيوانات الأليفة، المدينة</p>
+                    <p>سهولة الوصول من جميع أنحاء المدينة</p>
+                    <p>مواقف سيارات مجانية للزوار</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="faq">
+        <div class="container">
+            <h2>الأسئلة الشائعة</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>ما هي مواعيد العمل؟</h3>
+                    <p>نحن مفتوحون من السبت إلى الخميس من 8:00 صباحاً إلى 8:00 مساءً، والجمعة من 10:00 صباحاً إلى 6:00 مساءً. خدمة الطوارئ متاحة 24/7.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>هل يمكنني زيارة حيواني الأليف خلال إقامته؟h3>
+                    <p>نعم، نسمح بالزيارات اليومية بين 10:00 صباحاً و6:00 مساءً. يرجى حجز موعد مسبقاً لضمان توظيف الموظفين.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>ما هي الخدمات المتضمنة في كل حزمة؟h3>
+                    <p>كل حزمة تشمل الإقامة، الطعام، الماء، التنظيف اليومي، والمراقبة. الحزم المميزة تشمل أنشطة إضافية وتحديثات يومية.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>هل لديكم خدمة توصيل واستقبال؟h3>
+                    <p>نعم، نوفر خدمة التوصيل والاستقبال من وإلى المنزل بتكلفة إضافية. يمكن حجز الخدمة مسبقاً.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>كيف يمكنني حجز موعد؟h3>
+                    <p>يمكنك الحجز عبر الموقع الإلكتروني، أو بالاتصال بنا على الهاتف، أو زيارتنا شخصياً في المنتجع.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>هل تقبلون جميع أنواع الحيوانات الأليفة؟h3>
+                    <p>نقبل معظم أنواع الحيوانات الأليفة المنزلية مثل الكلاب والقطط والأرانب والطيور. يرجى التواصل معنا لمعرفة المزيد.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 منتجع الحيوانات الأليفة. جميع الحقوق محفوظة.</p>
+        <p>تصميم حديث وآمن | خدمات متميزة | رعاية 24/7</p>
+    </footer>
+    
+    <script>
+        // Language switching
+        let currentLang = 'ar';
+        let currentCurr = 'cny';
+        
+        function changeLang(lang) {
+            currentLang = lang;
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            localStorage.setItem('lang', currentLang);
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+            
+            const currSelect = document.getElementById('currSelect');
+            if (currSelect) currSelect.value = currentCurr;
+        }
+        
+        // toggle dropdown menu
+        document.addEventListener('click', function(e) {
+            const dropdown = document.querySelector('.lang-dropdown');
+            if (!dropdown) return;
+            if (dropdown.contains(e.target)) {
+                dropdown.classList.toggle('open');
+                const btn = dropdown.querySelector('button');
+                const isOpen = dropdown.classList.contains('open');
+                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            } else {
+                dropdown.classList.remove('open');
+                const btn = dropdown.querySelector('button');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            }
+        });
+        
+        // menu item selection
+        document.querySelectorAll('.lang-menu li').forEach(li => {
+            li.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const chosen = this.getAttribute('data-lang');
+                changeLang(chosen);
+                const dropdown = document.querySelector('.lang-dropdown');
+                if (dropdown) dropdown.classList.remove('open');
+                const btn = document.getElementById('langBtn');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            });
+        });
+        
+        function changeCurr(select) {
+            const value = select.value;
+            currentCurr = value;
+            localStorage.setItem('curr', currentCurr);
+            
+            // Update prices
+            const prices = document.querySelectorAll('.price');
+            prices.forEach(priceEl => {
+                const text = priceEl.textContent;
+                const match = text.match(/(\d+)/);
+                if (match) {
+                    const cnyPrice = parseInt(match[1]);
+                    let newPrice;
+                    let symbol;
+                    if (value === 'usd') {
+                        newPrice = Math.round(cnyPrice / 7.21);
+                        symbol = '$';
+                    } else { // cny
+                        newPrice = cnyPrice;
+                        symbol = '¥';
+                    }
+                    priceEl.textContent = text.replace(/\d+/, newPrice).replace(/¥/, symbol);
+                }
+            });
+        }
+        
+        function toggleTheme(btn) {
+            document.body.classList.toggle('dark');
+            if (document.body.classList.contains('dark')) {
+                btn.textContent = '☀️';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                btn.textContent = '🌙';
+                localStorage.setItem('theme', 'light');
+            }
+        }
+        
+        // Load preferences from localStorage
+        window.addEventListener('load', function() {
+            const savedLang = localStorage.getItem('lang') || 'ar';
+            const savedCurr = localStorage.getItem('curr') || 'cny';
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            
+            currentLang = savedLang;
+            currentCurr = savedCurr;
+            
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark');
+                document.getElementById('themeBtn').textContent = '☀️';
+            }
+            
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+            
+            const currSelect = document.getElementById('currSelect');
+            if (currSelect) {
+                currSelect.value = currentCurr;
+                changeCurr(currSelect); // Update prices on load
+            }
+        });
+        
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const urgency = document.getElementById('urgency').value;
+            const message = 'شكراً لتواصلك معنا!\n\n' +
+                          'سنتواصل معك خلال ' + 
+                          (urgency === 'emergency' ? 'ساعة واحدة' : 
+                           urgency === 'urgent' ? '4 ساعات' : '24 ساعة') + 
+                          ' للرد على استفسارك.';
+            
+            alert(message);
+            this.reset();
+        });
+    </script>
+</body>
+</html>

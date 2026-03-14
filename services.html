@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمات - منتجع الحيوانات الأليفة</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="language.js" defer></script>
+    <script src="common.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🐾 منتجع الحيوانات</div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">حول المنتجع</a></li>
+                <li><a href="services.html" class="active">الخدمات</a></li>
+                <li><a href="booking.html">الحجز</a></li>
+                <li><a href="gallery.html">المعرض</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <div class="controls">
+                <div class="lang-dropdown">
+                    <button id="langBtn" aria-haspopup="true" aria-expanded="false">العربية ▾</button>
+                    <ul class="lang-menu" role="menu">
+                        <li role="menuitem" data-lang="ar">العربية</li>
+                        <li role="menuitem" data-lang="en">English</li>
+                        <li role="menuitem" data-lang="zh">中文</li>
+                    </ul>
+                </div>
+                <button id="themeBtn" onclick="toggleTheme(this)">🌙</button>
+            </div>
+        </nav>
+    </header>
+    
+    <section class="hero" id="home" style="background: var(--gradient-hero);">
+        <div class="hero-content">
+            <h1>خدماتنا المتكاملة</h1>
+            <p>نقدم أفضل الخدمات لرعاية حيوانك الأليف مع ضمان الجودة والأمان التام</p>
+        </div>
+    </section>
+    
+    <section id="services">
+        <div class="container">
+            <h2>خدماتنا الرئيسية</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="images/الاقامة الفاخرة.jpg" alt="الإقامة الفاخرة">
+                    <h3>🏨 الإقامة الفاخرة</h3>
+                    <ul>
+                        <li>غرف مزودة بتدفئة/تبريد تحت الأرضية</li>
+                        <li>تلفاز لتلطيف أجواء الانتظار</li>
+                        <li>مراقبة مستمرة بالكاميرات</li>
+                        <li>راحة وأمان تام 24/7</li>
+                        <li>غرف منفصلة لكل حيوان</li>
+                        <li>تنظيف يومي وتعقيم</li>
+                    </ul>
+                    <div class="service-price">
+                        <div class="price">من 288 ¥/يوم</div>
+                        <div class="price-note">حسب حجم الحيوان والخدمات المطلوبة</div>
+                    </div>
+                    <a href="booking.html" class="cta-button">احجز الآن</a>
+                </div>
+                <div class="service-card">
+                    <img src="images/صالة الحلاقة ومنتجع المرافق.jpg" alt="صالة الحلاقة والعناية">
+                    <h3>💇‍♀️ صالة الحلاقة والعناية</h3>
+                    <ul>
+                        <li>حلاقة وتقليم الشعر المهني</li>
+                        <li>غسل وتنظيف شامل</li>
+                        <li>قص الأظافر وتنظيف الأذنين</li>
+                        <li>علاجات تجميلية خاصة</li>
+                        <li>منتجات عناية عالية الجودة</li>
+                        <li>استشارات عناية شهرية</li>
+                    </ul>
+                    <div class="service-price">
+                        <div class="price">من 154 ¥</div>
+                        <div class="price-note">حسب نوع الخدمة وحجم الحيوان</div>
+                    </div>
+                    <a href="booking.html" class="cta-button">احجز الآن</a>
+                </div>
+                <div class="service-card">
+                    <img src="images/خدمة التوصيل.jpg" alt="خدمة التوصيل والاستقبال">
+                    <h3>🚗 خدمة التوصيل والاستقبال</h3>
+                    <ul>
+                        <li>توصيل من وإلى المكان</li>
+                        <li>سيارات معقمة ومكيفة</li>
+                        <li>سائقون مدربون ومحترفون</li>
+                        <li>أقفاص آمنة ومريحة</li>
+                        <li>تتبع الرحلة عبر التطبيق</li>
+                        <li>تأمين شامل أثناء النقل</li>
+                    </ul>
+                    <div class="service-price">
+                        <div class="price">من 96 ¥</div>
+                        <div class="price-note">حسب المسافة والمنطقة</div>
+                    </div>
+                    <a href="booking.html" class="cta-button">اطلب الخدمة</a>
+                </div>
+                <div class="service-card">
+                    <img src="images/الخدمات البيطرية.jpg" alt="الخدمات البيطرية">
+                    <h3>🏥 الخدمات البيطرية</h3>
+                    <ul>
+                        <li>خدمات بيطرية متاحة 24/7</li>
+                        <li>طبيب بيطري متخصص مقيم</li>
+                        <li>إسعافات أولية وطوارئ</li>
+                        <li>فحوصات دورية وتلقيحات</li>
+                        <li>استشارات صحية وتغذية</li>
+                        <li>أدوية وعلاجات طارئة</li>
+                    </ul>
+                    <div class="service-price">
+                        <div class="price">من 192 ¥</div>
+                        <div class="price-note">حسب نوع الفحص أو العلاج</div>
+                    </div>
+                    <a href="booking.html" class="cta-button">احجز موعد</a>
+                </div>
+                <div class="service-card">
+                    <img src="images/الأنشطة والألعاب.jpg" alt="الأنشطة والترفيه">
+                    <h3>🌲 الأنشطة والترفيه</h3>
+                    <ul>
+                        <li>التمشية في الغابات والمنتزهات</li>
+                        <li>مراعي خارجية آمنة وواسعة</li>
+                        <li>حظيرة لعب داخلية مكيفة</li>
+                        <li>مسارات رشاقة وتمارين</li>
+                        <li>ألعاب تفاعلية وتعليمية</li>
+                        <li>أنشطة جماعية آمنة</li>
+                    </ul>
+                    <div class="service-price">
+                        <div class="price">مشمول في الحزم</div>
+                        <div class="price-note">أنشطة يومية مجانية مع الإقامة</div>
+                    </div>
+                    <a href="booking.html" class="cta-button">اعرف المزيد</a>
+                </div>
+                <div class="service-card">
+                    <img src="images/خدمات إضافية.jpg" alt="خدمات إضافية">
+                    <h3>✨ خدمات إضافية</h3>
+                    <ul>
+                        <li>مساحة عشب خاصة آمنة</li>
+                        <li>حفرة رمل آمنة للعب</li>
+                        <li>تحديثات وصور يومية</li>
+                        <li>مكافآت ولعب خاصة</li>
+                        <li>وجبات صحية مخصصة</li>
+                        <li>خدمات تصوير احترافية</li>
+                    </ul>
+                    <div class="service-price">
+                        <div class="price">من 58 ¥</div>
+                        <div class="price-note">حسب الخدمة المطلوبة</div>
+                    </div>
+                    <a href="booking.html" class="cta-button">اطلب الخدمة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 منتجع الحيوانات الأليفة. جميع الحقوق محفوظة.</p>
+        <p>تصميم حديث وآمن | خدمات متميزة | رعاية 24/7</p>
+    </footer>
+    
+    <script>
+        // Language switching
+        let currentLang = 'ar';
+        let currentCurr = 'cny';
+        
+        function changeLang(lang) {
+            currentLang = lang;
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            localStorage.setItem('lang', currentLang);
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+        }
+        
+        // toggle dropdown menu
+        document.addEventListener('click', function(e) {
+            const dropdown = document.querySelector('.lang-dropdown');
+            if (!dropdown) return;
+            if (dropdown.contains(e.target)) {
+                dropdown.classList.toggle('open');
+                const btn = dropdown.querySelector('button');
+                const isOpen = dropdown.classList.contains('open');
+                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            } else {
+                dropdown.classList.remove('open');
+                const btn = dropdown.querySelector('button');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            }
+        });
+        
+        // menu item selection
+        document.querySelectorAll('.lang-menu li').forEach(li => {
+            li.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const chosen = this.getAttribute('data-lang');
+                changeLang(chosen);
+                const dropdown = document.querySelector('.lang-dropdown');
+                if (dropdown) dropdown.classList.remove('open');
+                const btn = document.getElementById('langBtn');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            });
+        });
+        
+        function changeCurr(select) {
+            const value = select.value;
+            currentCurr = value;
+            localStorage.setItem('curr', currentCurr);
+            
+            // Update prices
+            const prices = document.querySelectorAll('.price');
+            prices.forEach(priceEl => {
+                const text = priceEl.textContent;
+                const match = text.match(/(\d+)/);
+                if (match) {
+                    const cnyPrice = parseInt(match[1]);
+                    let newPrice;
+                    let symbol;
+                    if (value === 'usd') {
+                        newPrice = Math.round(cnyPrice / 7.21);
+                        symbol = '$';
+                    } else { // cny
+                        newPrice = cnyPrice;
+                        symbol = '¥';
+                    }
+                    priceEl.textContent = text.replace(/\d+/, newPrice).replace(/¥/, symbol);
+                }
+            });
+        }
+        
+        function toggleTheme(btn) {
+            document.body.classList.toggle('dark');
+            if (document.body.classList.contains('dark')) {
+                btn.textContent = '☀️';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                btn.textContent = '🌙';
+                localStorage.setItem('theme', 'light');
+            }
+        }
+        
+        // Load preferences from localStorage
+        window.addEventListener('load', function() {
+            const savedLang = localStorage.getItem('lang') || 'ar';
+            const savedCurr = localStorage.getItem('curr') || 'cny';
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            
+            currentLang = savedLang;
+            currentCurr = savedCurr;
+            
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark');
+                document.getElementById('themeBtn').textContent = '☀️';
+            }
+            
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+            
+            const currSelect = document.getElementById('currSelect');
+            if (currSelect) {
+                currSelect.value = currentCurr;
+                changeCurr(currSelect); // Update prices on load
+            }
+        });
+    </script>
+</body>
+</html>

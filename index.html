@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجع الحيوانات الأليفة - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="language.js" defer></script>
+    <script src="common.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🐾 منتجع الحيوانات</div>
+            <ul>
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="about.html">حول المنتجع</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="booking.html">الحجز</a></li>
+                <li><a href="gallery.html">المعرض</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <div class="controls">
+                <div class="lang-dropdown">
+                    <button id="langBtn" aria-haspopup="true" aria-expanded="false">العربية ▾</button>
+                    <ul class="lang-menu" role="menu">
+                        <li role="menuitem" data-lang="ar">العربية</li>
+                        <li role="menuitem" data-lang="en">English</li>
+                        <li role="menuitem" data-lang="zh">中文</li>
+                    </ul>
+                </div>
+                <button id="themeBtn" onclick="toggleTheme(this)">🌙</button>
+            </div>
+        </nav>
+    </header>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>مرحباً بك في منتجع الحيوانات الأليفة الفاخر</h1>
+            <p>مأوى شامل وآمن لحيواناتك الأليفة مع أفضل الخدمات والرعاية 24/7</p>
+            <a href="contact.html" class="cta-button">اطلب خدمة الآن</a>
+        </div>
+        <video class="hero-bg-video" autoplay muted loop playsinline>
+            <source src="videos/فيديو الكلاب.mp4" type="video/mp4">
+            متصفحك لا يدعم عرض الفيديو.
+        </video>
+    </section>
+    <section id="about">
+        <div class="container">
+            <h2>عن منتجعنا</h2>
+            <p style="text-align:center;font-size:1.1rem;color:#666;max-width:800px;margin:0 auto 2rem;">نحن نوفر خدمات رعاية شاملة للحيوانات الأليفة بأعلى معايير الجودة والأمان. فريقنا المتخصص مُدرب على التعامل مع جميع احتياجات حيوانك الخاص.</p>
+        </div>
+    </section>
+    <section id="services">
+        <div class="container">
+            <h2>خدماتنا الرئيسية</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="images/الاقامة الفاخرة.jpg" alt="الإقامة الفاخرة">
+                    <h3>🏨 الإقامة الفاخرة</h3>
+                    <ul>
+                        <li>غرف مزودة بتدفئة/تبريد تحت الأرضية</li>
+                        <li>تلفاز لتلطيف أجواء الانتظار</li>
+                        <li>مراقبة مستمرة للحيوانات</li>
+                        <li>راحة وأمان تام</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <img src="images/صالة الحلاقة ومنتجع المرافق.jpg" alt="صالة الحلاقة ومنتجع المرافق">
+                    <h3>💇‍♀️ صالة الحلاقة ومنتجع المرافق</h3>
+                    <ul>
+                        <li>خدمات حلاقة احترافية</li>
+                        <li>علاجات تجميلية وعناية</li>
+                        <li>خدمات تنظيف متخصصة</li>
+                        <li>منتجات عناية عالية الجودة</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <img src="images/خدمة التوصيل.jpg" alt="خدمة التوصيل والاستقبال">
+                    <h3>🚗 خدمة التوصيل والاستقبال</h3>
+                    <ul>
+                        <li>توصيل من وإلى المكان</li>
+                        <li>سيارات معقمة وآمنة</li>
+                        <li>سائقون مدربون ومحترفون</li>
+                        <li>وقت محدد وموثوق</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <img src="images/الخدمات البيطرية.jpg" alt="الخدمات البيطرية">
+                    <h3>🏥 الخدمات البيطرية</h3>
+                    <ul>
+                        <li>خدمات بيطرية متاحة 24/7</li>
+                        <li>طبيب بيطري متخصص</li>
+                        <li>إسعافات أولية وطوارئ</li>
+                        <li>استشارات صحية</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <img src="images/الأنشطة والألعاب.jpg" alt="الأنشطة والألعاب">
+                    <h3>🌲 الأنشطة والألعاب</h3>
+                    <ul>
+                        <li>التمشية في الغابات والمنتزهات</li>
+                        <li>مراعي خارجية آمنة وواسعة</li>
+                        <li>حظيرة لعب داخلية مكيفة</li>
+                        <li>مسارات رشاقة وتمارين</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <img src="images/خدمات إضافية.jpg" alt="خدمات إضافية">
+                    <h3>✨ خدمات إضافية</h3>
+                    <ul>
+                        <li>مساحة عشب خاصة آمنة</li>
+                        <li>حفرة رمل آمنة للعب</li>
+                        <li>تحديثات وصور يومية</li>
+                        <li>مكافآت خاصة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="packages">
+        <div class="container">
+            <h2>حزمنا المميزة</h2>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>⭐ الحزمة المميزة</h3>
+                        <p>أفضل خدمة شاملة</p>
+                    </div>
+                    <div class="package-content">
+                        <ul>
+                            <li>المشي 4 مرات يوميًا</li>
+                            <li>ممارسة 4 أنشطة يومية</li>
+                            <li>مساحة عشب خاصة</li>
+                            <li>تحديثات يومية وصور</li>
+                            <li>مكافآت خاصة</li>
+                            <li>خدمات بيطرية 24/7</li>
+                            <li>غرفة مكيفة مريحة</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>💎 الحزمة الكلاسيكية</h3>
+                        <p>خدمة متوازنة</p>
+                    </div>
+                    <div class="package-content">
+                        <ul>
+                            <li>المشي 3 مرات يوميًا</li>
+                            <li>ممارسة 3 أنشطة يومية</li>
+                            <li>حظيرة لعب داخلية</li>
+                            <li>منطقة استرخاء آمنة</li>
+                            <li>جلسة حلاقة وتنظيف</li>
+                            <li>خدمات بيطرية 24/7</li>
+                            <li>وجبات صحية منتظمة</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>🐕 الحزمة اليومية</h3>
+                        <p>خدمة أساسية</p>
+                    </div>
+                    <div class="package-content">
+                        <ul>
+                            <li>المشي مرتين يوميًا</li>
+                            <li>منطقة لعب خارجية</li>
+                            <li>مسارات رشاقة</li>
+                            <li>حفرة رمل آمنة</li>
+                            <li>منطقة استرخاء</li>
+                            <li>خدمات بيطرية 24/7</li>
+                            <li>الإقامة المريحة</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align:center;margin-top:2rem;color:#666;"><strong>ملاحظة:</strong> تتوفر حزم مخصصة للإقامات الطويلة أو للحيوانات ذات المتطلبات الإضافية. يرجى <a href="contact.html" style="color:#3460B5;text-decoration:underline;">التواصل معنا</a> لترتيب حزمتك المخصصة.</p>
+        </div>
+    </section>
+    <section id="facilities">
+        <div class="container">
+            <h2>مرافقنا المتقدمة</h2>
+            <div class="facilities-grid">
+                <div class="facility-item">
+                    <div class="facility-icon">🏠</div>
+                    <h3>غرف مريحة</h3>
+                    <p>غرف مزودة بتدفئة وتبريد تحت الأرضية</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">📺</div>
+                    <h3>تلفاز ترفيهي</h3>
+                    <p>تلفاز في كل غرفة لتلطيف الأجواء</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🌳</div>
+                    <h3>مراعي خارجية</h3>
+                    <p>مساحات آمنة وواسعة للعب والركض</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🎪</div>
+                    <h3>حظيرة لعب داخلية</h3>
+                    <p>مساحة مكيفة آمنة للعب والتمرين</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🏥</div>
+                    <h3>عيادة بيطرية</h3>
+                    <p>خدمات بيطرية متاحة على مدار الساعة</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🛁</div>
+                    <h3>صالة حلاقة</h3>
+                    <p>خدمات حلاقة وعناية احترافية</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🌱</div>
+                    <h3>مساحة عشب خاصة</h3>
+                    <p>مشروع وآمن لخصوصية الحيوانات</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🍽️</div>
+                    <h3>وجبات صحية</h3>
+                    <p>وجبات متنوعة وصحية ومتوازنة</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">📷</div>
+                    <h3>تحديثات يومية</h3>
+                    <p>صور وفيديوهات يومية لحيوانك</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="container">
+            <h2>تواصل معنا</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div><h3>معلومات التواصل</h3></div>
+                    <div class="contact-item">
+                        <div><h4>📞 الهاتف</h4><p>+966 XX XXX XXXX</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <div><h4>📧 البريد الإلكتروني</h4><p>info@petresort.com</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <div><h4>📍 العنوان</h4><p>شارع الحيوانات الأليفة، المدينة</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <div><h4>⏰ ساعات العمل</h4><p>السبت - الخميس: 8:00 - 20:00</p><p>الجمعة: 10:00 - 18:00</p></div>
+                    </div>
+                </div>
+                <form aria-label="نموذج التواصل">
+                    <div class="form-group"><label for="name">اسمك الكامل *</label><input type="text" id="name" name="name" required aria-required="true"></div>
+                    <div class="form-group"><label for="email">البريد الإلكتروني *</label><input type="email" id="email" name="email" required aria-required="true"></div>
+                    <div class="form-group"><label for="phone">رقم الهاتف *</label><input type="tel" id="phone" name="phone" required aria-required="true"></div>
+                    <div class="form-group"><label for="pet-type">نوع الحيوان الأليف</label><select id="pet-type" name="pet-type"><option value="">اختر النوع</option><option value="dog">كلب</option><option value="cat">قطة</option><option value="rabbit">أرنب</option><option value="bird">طائر</option><option value="other">أخرى</option></select></div>
+                    <div class="form-group"><label for="package">الحزمة المطلوبة</label><select id="package" name="package"><option value="">اختر الحزمة</option><option value="premium">الحزمة المميزة</option><option value="classic">الحزمة الكلاسيكية</option><option value="daily">الحزمة اليومية</option><option value="custom">حزمة مخصصة</option></select></div>
+                    <div class="form-group"><label for="message">رسالتك *</label><textarea id="message" name="message" required aria-required="true" placeholder="أخبرنا عن احتياجاتك وأسئلتك..."></textarea></div>
+                    <button type="submit" class="submit-button">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 منتجع الحيوانات الأليفة. جميع الحقوق محفوظة.</p>
+        <p>تصميم حديث وآمن | خدمات متميزة | رعاية 24/7</p>
+    </footer>
+    <script>
+        // Language switching
+        let currentLang = 'ar';
+        let currentCurr = 'cny';
+        
+        function changeLang(lang) {
+            currentLang = lang;
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            localStorage.setItem('lang', currentLang);
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+        }
+        // toggle dropdown menu
+        document.addEventListener('click', function(e) {
+            const dropdown = document.querySelector('.lang-dropdown');
+            if (!dropdown) return;
+            if (dropdown.contains(e.target)) {
+                // click inside toggle visibility
+                dropdown.classList.toggle('open');
+                const btn = dropdown.querySelector('button');
+                const isOpen = dropdown.classList.contains('open');
+                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            } else {
+                // click outside closes
+                dropdown.classList.remove('open');
+                const btn = dropdown.querySelector('button');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            }
+        });
+        // menu item selection
+        document.querySelectorAll('.lang-menu li').forEach(li => {
+            li.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const chosen = this.getAttribute('data-lang');
+                changeLang(chosen);
+                // hide after selection
+                const dropdown = document.querySelector('.lang-dropdown');
+                if (dropdown) dropdown.classList.remove('open');
+                const btn = document.getElementById('langBtn');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            });
+        });
+        
+        function changeCurr(select) {
+            const value = select.value;
+            currentCurr = value;
+            localStorage.setItem('curr', currentCurr);
+            
+            // Update prices
+            const prices = document.querySelectorAll('.price');
+            prices.forEach(priceEl => {
+                const text = priceEl.textContent;
+                const match = text.match(/(\d+)/);
+                if (match) {
+                    const cnyPrice = parseInt(match[1]);
+                    let newPrice;
+                    let symbol;
+                    if (value === 'usd') {
+                        newPrice = Math.round(cnyPrice / 7.21);
+                        symbol = '$';
+                    } else { // cny
+                        newPrice = cnyPrice;
+                        symbol = '¥';
+                    }
+                    priceEl.textContent = text.replace(/\d+/, newPrice).replace(/¥/, symbol);
+                }
+            });
+        }
+        
+        function toggleTheme(btn) {
+            document.body.classList.toggle('dark');
+            if (document.body.classList.contains('dark')) {
+                btn.textContent = '☀️';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                btn.textContent = '🌙';
+                localStorage.setItem('theme', 'light');
+            }
+        }
+        
+        // Load preferences from localStorage
+        window.addEventListener('load', function() {
+            const savedLang = localStorage.getItem('lang') || 'ar';
+            const savedCurr = localStorage.getItem('curr') || 'cny';
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            
+            currentLang = savedLang;
+            currentCurr = savedCurr;
+            
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark');
+                document.getElementById('themeBtn').textContent = '☀️';
+            }
+            
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+            
+            const currSelect = document.getElementById('currSelect');
+            if (currSelect) {
+                currSelect.value = currentCurr;
+                changeCurr(currSelect); // Update prices on load
+            }
+        });
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('شكراً لتواصلك معنا! سنتواصل معك قريباً.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

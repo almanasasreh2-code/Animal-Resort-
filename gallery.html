@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعرض - منتجع الحيوانات الأليفة</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="language.js" defer></script>
+    <script src="common.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🐾 منتجع الحيوانات</div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">حول المنتجع</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="booking.html">الحجز</a></li>
+                <li><a href="gallery.html" class="active">المعرض</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <div class="controls">
+                <div class="lang-dropdown">
+                    <button id="langBtn" aria-haspopup="true" aria-expanded="false">العربية ▾</button>
+                    <ul class="lang-menu" role="menu">
+                        <li role="menuitem" data-lang="ar">العربية</li>
+                        <li role="menuitem" data-lang="en">English</li>
+                        <li role="menuitem" data-lang="zh">中文</li>
+                    </ul>
+                </div>
+                <button id="themeBtn" onclick="toggleTheme(this)">🌙</button>
+            </div>
+        </nav>
+    </header>
+    
+    <section class="hero" id="home" style="background: var(--gradient-hero);">
+        <div class="hero-content">
+            <h1>معرض الصور والفيديو</h1>
+            <p>شاهد لحظات سعيدة لحيواناتنا الأليفة في منتجعنا</p>
+        </div>
+    </section>
+    
+    <section id="gallery">
+        <div class="container">
+            <h2>معرض الصور</h2>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="dogs">كلاب</button>
+                <button class="filter-btn" data-filter="cats">قطط</button>
+                <button class="filter-btn" data-filter="facilities">مرافق</button>
+                <button class="filter-btn" data-filter="activities">أنشطة</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="dogs">
+                    <img src="images/أصدقاء جدد.jpg" alt="أصدقاء جدد في المنتجع">
+                    <div class="gallery-overlay">
+                        <h3>أصدقاء جدد</h3>
+                        <p>لحظات المرح والتعارف بين الحيوانات في المنتجع</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="cats">
+                    <img src="images/لحظات سعادة.jpg" alt="لحظات سعيدة مع الحيوانات">
+                    <div class="gallery-overlay">
+                        <h3>لحظات السعادة</h3>
+                        <p>استرخاء وفرح داخل أجواء المنتجع المريحة</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="facilities">
+                    <img src="images/غرف الإقامة الفاخرة.jpg" alt="غرف الإقامة">
+                    <div class="gallery-overlay">
+                        <h3>غرف الإقامة الفاخرة</h3>
+                        <p>غرف مريحة ومكيفة لضمان الراحة</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="images/المراعي الخارجية.jpg" alt="أنشطة خارجية">
+                    <div class="gallery-overlay">
+                        <h3>اللعب في المراعي الخارجية</h3>
+                        <p>حيواناتنا تستمتع بالهواء النقي</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="facilities">
+                    <img src="images/صالة الحلاقة ومنتجع المرافق.jpg" alt="صالة الحلاقة والمرافق">
+                    <div class="gallery-overlay">
+                        <h3>صالة الحلاقة ومنتجع المرافق</h3>
+                        <p>مرافق كاملة للحلاقة والعناية اليومية بالحيوانات</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="cats">
+                    <img src="images/قطة في صالة الحلاقة.jpg" alt="قطة في صالة الحلاقة">
+                    <div class="gallery-overlay">
+                        <h3>جلسة حلاقة احترافية</h3>
+                        <p>عناية كاملة بفراء القطة</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="facilities">
+                    <img src="images/صالة الحلاقة المهنية.jpg" alt="صالة الحلاقة">
+                    <div class="gallery-overlay">
+                        <h3>صالة الحلاقة الاحترافية</h3>
+                        <p>معدات حديثة للعناية بالحيوانات</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activities">
+                    <img src="images/التمشية في الغابات.jpg" alt="تمشية الكلاب">
+                    <div class="gallery-overlay">
+                        <h3>جلسات التمشية اليومية</h3>
+                        <p>4 مرات مشي يومياً للحيوانات النشطة</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dogs">
+                    <img src="images/كلاب تلعب معاً.jpg" alt="كلاب تلعب معاً">
+                    <div class="gallery-overlay">
+                        <h3>لعب جماعي</h3>
+                        <p>الحيوانات تتعلم وتلعب معاً</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="videos">
+        <div class="container">
+            <h2>معرض الفيديو</h2>
+            <div class="video-grid">
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="images/لحظات سعادة.jpg" alt="لحظات سعيدة في المنتجع">
+                        <div class="play-button">▹</div>
+                    </div>
+                    <h3>لحظات سعيدة</h3>
+                    <p>لقطات من يوم مميز مع حيواناتنا الأليفة</p>
+                </div>
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="images/رعاية يومية.jpg" alt="يوم في حياة الحيوانات">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <h3>يوم في حياة الحيوانات</h3>
+                    <p>شاهد الروتين اليومي لحيواناتنا الأليفة</p>
+                </div>
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="images/الأنشطة والألعاب.jpg" alt="جلسات التدريب">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <h3>جلسات التدريب المميزة</h3>
+                    <p>شاهد كيف ندرب حيواناتنا باحترافية</p>
+                </div>
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <img src="images/لحظات سعادة.jpg" alt="شهادات العملاء">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <h3>شهادات العملاء</h3>
+                    <p>استمع إلى آراء عملائنا السعداء</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 منتجع الحيوانات الأليفة. جميع الحقوق محفوظة.</p>
+        <p>تصميم حديث وآمن | خدمات متميزة | رعاية 24/7</p>
+    </footer>
+    
+    <script>
+        // Language switching
+        let currentLang = 'ar';
+        let currentCurr = 'cny';
+        
+        function changeLang(lang) {
+            currentLang = lang;
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            localStorage.setItem('lang', currentLang);
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+        }
+        
+        // toggle dropdown menu
+        document.addEventListener('click', function(e) {
+            const dropdown = document.querySelector('.lang-dropdown');
+            if (!dropdown) return;
+            if (dropdown.contains(e.target)) {
+                dropdown.classList.toggle('open');
+                const btn = dropdown.querySelector('button');
+                const isOpen = dropdown.classList.contains('open');
+                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            } else {
+                dropdown.classList.remove('open');
+                const btn = dropdown.querySelector('button');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            }
+        });
+        
+        // menu item selection
+        document.querySelectorAll('.lang-menu li').forEach(li => {
+            li.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const chosen = this.getAttribute('data-lang');
+                changeLang(chosen);
+                const dropdown = document.querySelector('.lang-dropdown');
+                if (dropdown) dropdown.classList.remove('open');
+                const btn = document.getElementById('langBtn');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            });
+        });
+        
+        function changeCurr(select) {
+            const value = select.value;
+            currentCurr = value;
+            localStorage.setItem('curr', currentCurr);
+            
+            // Update prices
+            const prices = document.querySelectorAll('.price');
+            prices.forEach(priceEl => {
+                const text = priceEl.textContent;
+                const match = text.match(/(\d+)/);
+                if (match) {
+                    const cnyPrice = parseInt(match[1]);
+                    let newPrice;
+                    let symbol;
+                    if (value === 'usd') {
+                        newPrice = Math.round(cnyPrice / 7.21);
+                        symbol = '$';
+                    } else { // cny
+                        newPrice = cnyPrice;
+                        symbol = '¥';
+                    }
+                    priceEl.textContent = text.replace(/\d+/, newPrice).replace(/¥/, symbol);
+                }
+            });
+        }
+        
+        function toggleTheme(btn) {
+            document.body.classList.toggle('dark');
+            if (document.body.classList.contains('dark')) {
+                btn.textContent = '☀️';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                btn.textContent = '🌙';
+                localStorage.setItem('theme', 'light');
+            }
+        }
+        
+        // Load preferences from localStorage
+        window.addEventListener('load', function() {
+            const savedLang = localStorage.getItem('lang') || 'ar';
+            const savedCurr = localStorage.getItem('curr') || 'cny';
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            
+            currentLang = savedLang;
+            currentCurr = savedCurr;
+            
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark');
+                document.getElementById('themeBtn').textContent = '☀️';
+            }
+            
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = (currentLang === 'ar' ? 'العربية' : currentLang === 'en' ? 'English' : '中文') + ' ▾';
+            
+            const currSelect = document.getElementById('currSelect');
+            if (currSelect) {
+                currSelect.value = currentCurr;
+                changeCurr(currSelect); // Update prices on load
+            }
+        });
+        
+        // Gallery filtering
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Remove active class from all buttons
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filter = this.getAttribute('data-filter');
+                const items = document.querySelectorAll('.gallery-item');
+                
+                items.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Video play button simulation
+        document.querySelectorAll('.play-button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                alert('سيتم تشغيل الفيديو قريباً. هذه ميزة تجريبية.');
+            });
+        });
+    </script>
+</body>
+</html>
